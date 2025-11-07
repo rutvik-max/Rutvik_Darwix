@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+pyttsx3
+tts
+transformers
